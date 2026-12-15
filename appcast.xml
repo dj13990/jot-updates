@@ -4,6 +4,19 @@
         <title>Jot</title>
         <item>
             <title>0.1.0</title>
+            <pubDate>Tue, 15 Dec 2026 17:52:35 -0500</pubDate>
+            <sparkle:channel>test</sparkle:channel>
+            <sparkle:version>164</sparkle:version>
+            <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://dj13990.github.io/jot-updates/Jot-164.zip" length="15505487" type="application/octet-stream" sparkle:edSignature="/JeDqy+XO0E6Eo/sJVRLCp8ywqRcg4AG9MHP3ajYFiiZ5nWYbbbCAUv2SA4meEhQ5VBw8OI+ySr/3i/vqeUaCg=="/>
+            <sparkle:deltas>
+                <enclosure url="https://dj13990.github.io/jot-updates/Jot164-163.delta" sparkle:deltaFrom="163" length="1648454" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="oNvq3HUrJLgb1us4DHB+mo2BQ0bzNxfVbRB1AgYQ0NVQz9DJrNbJzCofqd+ktNjW4XhnGaislVpgrg8mpNFwBQ=="/>
+                <enclosure url="https://dj13990.github.io/jot-updates/Jot164-162.delta" sparkle:deltaFrom="162" length="2249450" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="NhSLzv+ghL0B4FlXwyO0TfEofY9Mbntva0ScHlnWU2GSYbsHA5QW/NlPw+o9ovo68zSXUmPxJ2EjohrQ1AS2Bg=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
+            <title>0.1.0</title>
             <pubDate>Tue, 15 Dec 2026 16:53:42 -0500</pubDate>
             <sparkle:channel>test</sparkle:channel>
             <sparkle:version>163</sparkle:version>
@@ -26,19 +39,6 @@
             <sparkle:deltas>
                 <enclosure url="https://dj13990.github.io/jot-updates/Jot162-161.delta" sparkle:deltaFrom="161" length="1192450" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="HggZt0CdJ5J/LcuM9WjG9cRSnAiZ6pyYIZsHA04IMDNmx+QCwdzsWP3mfVEMjCTTO1HPRAf7La9aK4kBVryKAQ=="/>
                 <enclosure url="https://dj13990.github.io/jot-updates/Jot162-160.delta" sparkle:deltaFrom="160" length="2455962" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="by5cktgNc7Un8QPdzf4bSnW6WgDrbA/fWViGqPNetKcUaaHiY0j+iSr4FAJ6TCs8SifgRKC6XbozO3UK3z3tCw=="/>
-            </sparkle:deltas>
-        </item>
-        <item>
-            <title>0.1.0</title>
-            <pubDate>Tue, 15 Dec 2026 05:09:04 -0500</pubDate>
-            <sparkle:channel>test</sparkle:channel>
-            <sparkle:version>161</sparkle:version>
-            <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <enclosure url="https://dj13990.github.io/jot-updates/Jot-161.zip" length="15362997" type="application/octet-stream" sparkle:edSignature="4AC9dZjSBIt+0tpbbEnjtFxbgMaf8uGyInav7EgZY7ttBX5ecFbNq/XrawCcpklUg6k7IvYGGR9jq+pmSJB1Bg=="/>
-            <sparkle:deltas>
-                <enclosure url="https://dj13990.github.io/jot-updates/Jot161-160.delta" sparkle:deltaFrom="160" length="2424326" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="bh+IoUpaSz6SGlH/rV7Ngzgbj0Jq8OcQfNmNTyTsDjz5thGeAh0LB4D3AO3qXR5cqQLfhOC0iGMB9cdvjD2UBw=="/>
-                <enclosure url="https://dj13990.github.io/jot-updates/Jot161-159.delta" sparkle:deltaFrom="159" length="4327330" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="s8kFLJAmiiDo/fpQVCV6okq/FM52ZH6rcNP9t3zr6ObDvSP+d9SvUqpY9mKRi4/FtvvilKYImX2ymYLaMUpUBQ=="/>
             </sparkle:deltas>
         </item>
         <item>
